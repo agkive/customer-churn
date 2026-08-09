@@ -30,7 +30,7 @@ docker run -p 8000:8000 churn-predictor
 Visit `http://localhost:8000/docs`.
 
 ## Example request
-
+(Note: Categorical fields are normalized (case/whitespace) before inference, so exact casing from the source dataset isn't required.)
 `POST /predict`
 ```json
 {
